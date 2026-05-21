@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Literature Review Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Literature Review Tracker</h1>
+    <p class="intro">A small local tool for tracking academic reading notes.</p>
+
+    <section class="card">
+      <input id="title" placeholder="Article title">
+      <input id="author" placeholder="Author(s)">
+      <input id="keywords" placeholder="Keywords, separated by commas">
+      <select id="status">
+        <option>To read</option>
+        <option>Reading</option>
+        <option>Completed</option>
+        <option>Useful for theory</option>
+        <option>Useful for methods</option>
+      </select>
+      <textarea id="notes" placeholder="Short notes"></textarea>
+      <button onclick="addEntry()">Add source</button>
+    </section>
+
+    <section class="toolbar">
+      <input id="search" placeholder="Search sources..." oninput="renderEntries()">
+      <button onclick="exportJSON()">Export JSON</button>
+    </section>
+
+    <section id="entries"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
